@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#efe4d4" />
+    <meta
+      name="description"
+      content="Ziyaad and Nameera invite you to celebrate their wedding."
+    />
+    <meta property="og:title" content="Ziyaad & Nameera — Wedding Invitation" />
+    <meta
+      property="og:description"
+      content="Open our invitation and celebrate with us."
+    />
+    <title>Ziyaad &amp; Nameera — Wedding Invitation</title>
+    <link rel="icon" href="assets/custom-monogram.png" type="image/png" />
+    <link rel="preload" href="assets/envelope-front.jpeg" as="image" type="image/jpeg" />
+    <link rel="preload" href="assets/custom-monogram.png" as="image" type="image/png" />
+    <link rel="preload" href="assets/pearl-curtain.webp" as="image" type="image/webp" />
+    <link rel="preload" href="assets/wedding-garden.webp" as="image" type="image/webp" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="experience" aria-live="polite">
+      <section class="intro" id="intro" aria-label="Open the wedding invitation">
+        <img class="envelope-front-image" src="assets/envelope-front.jpeg" alt="Cream floral wedding envelope with a burgundy wax seal and custom gold monogram" />
+
+        <button class="envelope-button" id="openInvitation" type="button" aria-label="Tap the wax seal to open Ziyaad and Nameera's invitation">
+          <span class="wax-transition" aria-hidden="true">
+            <span class="wax-ring wax-ring-one"></span>
+            <span class="wax-ring wax-ring-two"></span>
+            <span class="wax-portal"></span>
+            <span class="wax-sparks">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </span>
+          </span>
+        </button>
+
+        <div class="open-prompt" aria-hidden="true">
+          <!-- <span>Tap the wax to open</span> -->
+          <!-- <svg viewBox="0 0 24 24" role="img">
+            <path d="M12 5v13m0 0 5-5m-5 5-5-5" />
+          </svg> -->
+        </div>
+      </section>
+
+      <section class="invitation" id="invitation" aria-label="Wedding invitation" aria-hidden="true">
+        <div class="scene" aria-hidden="true"></div>
+        <div class="scene-shade" aria-hidden="true"></div>
+
+        <div class="invitation-copy" id="invitationCopy">
+          <div class="mini-monogram" aria-hidden="true"><img src="assets/custom-monogram.png" alt="" /></div>
+          <p class="eyebrow" id="announcement">With full hearts</p>
+          <h1>
+            <span id="partnerOne">Ziyaad</span>
+            <span class="name-amp">&amp;</span>
+            <span id="partnerTwo">Nameera</span>
+          </h1>
+          <p class="occasion">joyfully invite you to their wedding</p>
+          <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+          <p class="date" id="dateDisplay">Friday · 14 August 2026</p>
+          <div class="event-sequence">
+            <p class="event-line" id="nikahDisplay">Nikah at Jummah Masjid · 5:00 PM</p>
+            <span class="event-connector" aria-hidden="true"></span>
+            <p class="event-line event-line-reception" id="receptionDisplay">
+              <span id="receptionLead">Followed by a dinner reception at</span>
+              <span id="receptionDetails">Taher Bagh · Champ de Mars · 6:30 PM</span>
+            </p>
+          </div>
+
+          <button class="details-button" id="showDetails" type="button">
+            View details
+          </button>
+        </div>
+
+        <div class="curtains" id="curtains" aria-hidden="true">
+          <div class="curtain curtain-left"></div>
+          <div class="curtain curtain-right"></div>
+          <div class="curtain-glow"></div>
+        </div>
+
+        <div class="invitation-controls">
+          <button class="round-button" id="soundToggle" type="button" aria-label="Pause music" aria-pressed="true">
+            <svg class="sound-on-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M11 5 6.8 8.5H3.5v7h3.3L11 19V5Zm4.4 3.1a5.4 5.4 0 0 1 0 7.8M18 5.5a9 9 0 0 1 0 13" />
+            </svg>
+            <svg class="sound-off-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M11 5 6.8 8.5H3.5v7h3.3L11 19V5Zm4.5 5 5 5m0-5-5 5" />
+            </svg>
+          </button>
+          <button class="round-button" id="replayInvitation" type="button" aria-label="Replay invitation animation">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4.8 9A8 8 0 1 1 5 15.5M4.8 9V4.5M4.8 9h4.5" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="footer-monogram" aria-hidden="true"><img src="assets/custom-monogram.png" alt="" /></div>
+      </section>
+    </main>
+
+    <dialog class="details-dialog" id="detailsDialog">
+      <button class="dialog-close" id="closeDetails" type="button" aria-label="Close wedding details">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
+      </button>
+      <div class="dialog-monogram" aria-hidden="true"><img src="assets/custom-monogram.png" alt="" /></div>
+      <p class="eyebrow">Save the date</p>
+      <h2>Ziyaad &amp; Nameera</h2>
+      <div class="dialog-ornament" aria-hidden="true"></div>
+
+      <dl class="event-details">
+        <div>
+          <dt>Date</dt>
+          <dd id="dialogDate">Friday, 14 August 2026</dd>
+        </div>
+        <div>
+          <dt>Nikah</dt>
+          <dd id="dialogNikah">Jummah Masjid · 5:00 PM</dd>
+        </div>
+        <div>
+          <dt>Dinner reception</dt>
+          <dd id="dialogReception">Taher Bagh · Champ de Mars · 6:30 PM</dd>
+        </div>
+        <!-- <div>
+          <dt>RSVP</dt>
+          <dd id="dialogRsvp">Details to follow</dd>
+        </div> -->
+      </dl>
+
+      <div class="dialog-actions">
+        <a class="action-link is-disabled" id="calendarLink" aria-disabled="true">Add to calendar</a>
+        <a class="action-link is-disabled" id="mapLink" aria-disabled="true">View location</a>
+      </div>
+      <p class="dialog-note" id="dialogNote">We look forward to celebrating this joyful evening with you.</p>
+    </dialog>
+
+    <audio id="weiAudio" loop>
+      <source src="https://pub-4dc8201144ca418fb604349c73e8c724.r2.dev/Einaudi_ Divenire (1) (1).mp3" type="audio/mp3">
+    </audio>
+
+    <script src="app.js"></script>
+  </body>
+</html>
